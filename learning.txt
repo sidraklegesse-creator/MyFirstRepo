@@ -1,3 +1,5 @@
+            What I have learned from this course
+
 Learning Linux in the ALX pathway program has been a good starting point for me.
 I’ve only been learning for one week, but I’m already getting used to basic commands, navigating folders, and understanding how the system works.
 The lessons are beginner-friendly, and practicing every day is helping me build confidence.
